@@ -1,7 +1,7 @@
 {
   "id": "native-ddns-sync",
   "name": "智能动态域名同步",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "纯 Go 原生动态域名同步工具：支持 IPv4/IPv6 公网探测、Cloudflare API v4、AliDNS 及通用 Webhook 自动更新，仅监听本地回环控制台端口。",
   "arch": "arm64",
   "entry_bin": "bin/native-ddns-sync",

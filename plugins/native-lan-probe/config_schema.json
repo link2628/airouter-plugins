@@ -1,0 +1,42 @@
+{
+  "title": "局域网带宽实测探针配置",
+  "description": "配置局域网下行/上行测速默认数据量、单次载荷上限与延迟抖动采样次数",
+  "fields": [
+    {
+      "key": "default_download_mb",
+      "label": "默认下行测速量（MB）",
+      "type": "number",
+      "default": 16,
+      "required": true,
+      "placeholder": "16",
+      "description": "单次内网下行吞吐测速默认传输的数据大小（MB）"
+    },
+    {
+      "key": "default_upload_mb",
+      "label": "默认上行测速量（MB）",
+      "type": "number",
+      "default": 8,
+      "required": true,
+      "placeholder": "8",
+      "description": "单次内网上行吞吐测速默认上传的数据大小（MB）"
+    },
+    {
+      "key": "max_payload_mb",
+      "label": "单次测速载荷上限（MB）",
+      "type": "number",
+      "default": 256,
+      "required": false,
+      "placeholder": "256",
+      "description": "限制单次测速最大载荷以保护路由器内存与局域网带宽"
+    },
+    {
+      "key": "ping_samples",
+      "label": "延迟抖动采样次数",
+      "type": "number",
+      "default": 16,
+      "required": false,
+      "placeholder": "16",
+      "description": "每次测速评估平均 RTT 与抖动（Jitter）的采样次数"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "title": "目录定时快照归档配置",
+  "description": "配置外接存储默认归档输出目录、历史快照保留份数及默认定时归档周期",
+  "fields": [
+    {
+      "key": "default_dest_dir",
+      "label": "默认归档输出目录",
+      "type": "string",
+      "default": "/mnt/sda1/backups",
+      "required": true,
+      "placeholder": "/mnt/sda1/backups",
+      "description": "用于存放 .tar.gz 快照归档与 SHA-256 校验清单的目标挂载目录"
+    },
+    {
+      "key": "default_keep_count",
+      "label": "历史快照保留份数",
+      "type": "number",
+      "default": 5,
+      "required": true,
+      "placeholder": "5",
+      "description": "超出保留份数后自动按时间轮转清理最旧的归档文件"
+    },
+    {
+      "key": "default_interval_hours",
+      "label": "默认归档周期（小时）",
+      "type": "number",
+      "default": 24,
+      "required": true,
+      "placeholder": "24",
+      "description": "新建归档任务时的默认自动执行间隔（小时）"
+    }
+  ]
+}

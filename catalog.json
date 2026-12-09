@@ -5,7 +5,7 @@
     {
       "id": "native-ddns-sync",
       "name": "原生动态域名同步",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "published_at": "2026-12-09",
       "updated_at": "2026-12-09",
       "category": "networking",
@@ -13,7 +13,7 @@
       "description": "纯 Go 单二进制沙盒化插件，定期探测公网 IPv4/IPv6 变化并安全同步至主流域名解析记录（支持 Cloudflare API v4、AliDNS 及通用 Webhook）。",
       "use_cases": ["公网动态 IP 自动同步至 Cloudflare/AliDNS 域名解析", "在家部署远程访问域名与 NAS 域名绑定"],
       "keywords": ["ddns", "动态域名", "域名解析", "公网ip", "cloudflare", "alidns", "webhook", "远程访问"],
-      "whats_new": "支持 IPv4/IPv6 双栈探测、Cloudflare/AliDNS/Webhook 同步与自描述配置契约",
+      "whats_new": "新增 config_schema.json 自描述配置契约，支持 AI 管家自动配置与 WebUI 1:1 白盒表单编辑",
       "author": "Official",
       "min_ram_mb": 24,
       "requires_docker": false,
@@ -22,9 +22,9 @@
       "non_invasive": true,
       "archs": {
         "arm64": {
-          "download_url": "releases/download/v1.0.0/native-ddns-sync-arm64.tar.gz",
-          "sha256": "8888656729d80ea2c4e224e273129b376ab7a5bc4941ab4589532351c367868a",
-          "size_bytes": 3620494,
+          "download_url": "releases/download/v1.0.2/native-ddns-sync-arm64.tar.gz",
+          "sha256": "ac5111e2a492255c26421afda502a2e1b34b06548f049d8a5a33461d39ebe80c",
+          "size_bytes": 3633394,
           "filename": "native-ddns-sync-arm64.tar.gz"
         }
       }
@@ -32,7 +32,7 @@
     {
       "id": "native-wol-hub",
       "name": "局域网设备远程唤醒",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "published_at": "2026-12-09",
       "updated_at": "2026-12-09",
       "category": "system",
@@ -40,7 +40,7 @@
       "description": "纯 Go 单二进制沙盒化插件，向局域网目标 MAC 主机发送标准 Wake-on-LAN 102 字节 Magic Packet 唤醒封包并支持设备分组管理。",
       "use_cases": ["远程一键开机家中台式机或 NAS 主机", "批量唤醒局域网办公电脑与设备分组管理"],
       "keywords": ["wol", "远程开机", "远程唤醒", "网络唤醒", "wake on lan", "magic packet", "mac开机", "电脑开机"],
-      "whats_new": "支持标准 102 字节 Magic Packet UDP 广播与常用主机设备分组唤醒",
+      "whats_new": "新增 config_schema.json 自描述配置契约，支持 AI 管家自动配置与 WebUI 1:1 白盒表单编辑",
       "author": "Official",
       "min_ram_mb": 24,
       "requires_docker": false,
@@ -49,9 +49,9 @@
       "non_invasive": true,
       "archs": {
         "arm64": {
-          "download_url": "releases/download/v1.0.0/native-wol-hub-arm64.tar.gz",
-          "sha256": "1e75e897dc617522ad19d379eeee67f7d02387e38415da37a5f2ba390bfc97f4",
-          "size_bytes": 3414798,
+          "download_url": "releases/download/v1.0.2/native-wol-hub-arm64.tar.gz",
+          "sha256": "7da0be31659419d6521c42bea4283477e51a60b0ee278c52b0be93a6b494e853",
+          "size_bytes": 3418868,
           "filename": "native-wol-hub-arm64.tar.gz"
         }
       }
@@ -59,7 +59,7 @@
     {
       "id": "native-lan-probe",
       "name": "局域网吞吐与链路探测",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "published_at": "2026-12-09",
       "updated_at": "2026-12-09",
       "category": "networking",
@@ -67,7 +67,7 @@
       "description": "纯 Go 单二进制沙盒化插件，提供局域网内网带宽测速、抖动评估与端口延迟探测面板。",
       "use_cases": ["排查局域网内网传输慢与 Wi-Fi 吞吐瓶颈", "测试内网服务器端口连通性与延迟抖动"],
       "keywords": ["内网测速", "局域网测速", "吞吐", "带宽测试", "抖动", "端口探测", "lan", "iperf"],
-      "whats_new": "提供内网带宽吞吐测试、抖动评估与多端口延迟探测面板",
+      "whats_new": "新增 config_schema.json 自描述配置契约，支持 AI 管家自动配置与 WebUI 1:1 白盒表单编辑",
       "author": "Official",
       "min_ram_mb": 32,
       "requires_docker": false,
@@ -76,9 +76,9 @@
       "non_invasive": true,
       "archs": {
         "arm64": {
-          "download_url": "releases/download/v1.0.0/native-lan-probe-arm64.tar.gz",
-          "sha256": "2b34394c1a384a1b899770ed3eb4443038a6ebdaf7bb73ad7aec2a691a28360e",
-          "size_bytes": 3412485,
+          "download_url": "releases/download/v1.0.2/native-lan-probe-arm64.tar.gz",
+          "sha256": "547b9e4f604ff8ad45cb70694efa7a6a5d39472e0b4cfd93a2105350638868c3",
+          "size_bytes": 3417498,
           "filename": "native-lan-probe-arm64.tar.gz"
         }
       }
@@ -86,7 +86,7 @@
     {
       "id": "native-ssl-watch",
       "name": "业务域名与证书巡检",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "published_at": "2026-12-09",
       "updated_at": "2026-12-09",
       "category": "networking",
@@ -94,7 +94,7 @@
       "description": "纯 Go 单二进制沙盒化插件，定期巡检业务域名 HTTPS/TLS 证书剩余到期天数并推送异常提醒。",
       "use_cases": ["监控自建站点 HTTPS 证书有效期防止过期中断", "定期批量巡检业务域名 TLS 证书状态"],
       "keywords": ["ssl", "tls", "https", "证书监控", "证书过期", "域名巡检"],
-      "whats_new": "支持批量巡检业务域名 HTTPS/TLS 证书剩余有效期与过期预警",
+      "whats_new": "新增 config_schema.json 自描述配置契约，支持 AI 管家自动配置与 WebUI 1:1 白盒表单编辑",
       "author": "Official",
       "min_ram_mb": 24,
       "requires_docker": false,
@@ -103,9 +103,9 @@
       "non_invasive": true,
       "archs": {
         "arm64": {
-          "download_url": "releases/download/v1.0.0/native-ssl-watch-arm64.tar.gz",
-          "sha256": "637e1d13fbe4022913caa89bacdf26473adc9ab4ecb2998b68c22ddbfb46cfe9",
-          "size_bytes": 3617698,
+          "download_url": "releases/download/v1.0.2/native-ssl-watch-arm64.tar.gz",
+          "sha256": "ab417f1d1ee709a98c1ced65e9447fb3fbc422b84b6fa4f57cfedfd6d7d51763",
+          "size_bytes": 3631075,
           "filename": "native-ssl-watch-arm64.tar.gz"
         }
       }
@@ -113,7 +113,7 @@
     {
       "id": "native-backup-sync",
       "name": "目录定时快照归档助手",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "published_at": "2026-12-09",
       "updated_at": "2026-12-09",
       "category": "storage",
@@ -121,7 +121,7 @@
       "description": "纯 Go 单二进制沙盒化插件，对挂载存储的重要目录执行定时压缩归档、历史轮转清理与完整性校验。",
       "use_cases": ["定时压缩备份 U 盘或外接硬盘中的重要资料", "自动轮转清理历史归档并校验 SHA-256 完整性"],
       "keywords": ["备份", "归档", "快照", "存储", "定时备份", "轮转清理", "backup"],
-      "whats_new": "支持定时目录压缩归档、历史份数轮转清理与 SHA-256 完整性校验",
+      "whats_new": "新增 config_schema.json 自描述配置契约，支持 AI 管家自动配置与 WebUI 1:1 白盒表单编辑",
       "author": "Official",
       "min_ram_mb": 32,
       "requires_docker": false,
@@ -130,9 +130,9 @@
       "non_invasive": true,
       "archs": {
         "arm64": {
-          "download_url": "releases/download/v1.0.0/native-backup-sync-arm64.tar.gz",
-          "sha256": "cb5a8fbbb2e3a2748e40c0484d17ffc35befe9aaea3a1676089362af811b5113",
-          "size_bytes": 3552723,
+          "download_url": "releases/download/v1.0.2/native-backup-sync-arm64.tar.gz",
+          "sha256": "84995b1bf2e7f4d70f4696765cf76febd162d0832932e106f517214cd1da8568",
+          "size_bytes": 3559328,
           "filename": "native-backup-sync-arm64.tar.gz"
         }
       }

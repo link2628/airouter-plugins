@@ -1,0 +1,41 @@
+{
+  "title": "业务域名与证书巡检配置",
+  "description": "配置 HTTPS/TLS 证书定时巡检周期、握手超时、临期预警天数及异常 Webhook 通知地址",
+  "fields": [
+    {
+      "key": "check_interval_min",
+      "label": "巡检周期（分钟）",
+      "type": "number",
+      "default": 360,
+      "required": true,
+      "placeholder": "360",
+      "description": "自动巡检已添加业务域名 TLS 证书有效期的间隔（0 表示仅手动巡检）"
+    },
+    {
+      "key": "timeout_sec",
+      "label": "TLS 握手超时（秒）",
+      "type": "number",
+      "default": 8,
+      "required": false,
+      "placeholder": "8",
+      "description": "单个域名建立 TLS 握手并读取叶子证书的最大等待时间"
+    },
+    {
+      "key": "default_warn_days",
+      "label": "默认临期预警天数",
+      "type": "number",
+      "default": 14,
+      "required": true,
+      "placeholder": "14",
+      "description": "证书剩余有效期低于该天数时标记为即将过期并触发提醒"
+    },
+    {
+      "key": "webhook_url",
+      "label": "告警 Webhook 地址",
+      "type": "string",
+      "required": false,
+      "placeholder": "https://hooks.example.com/ssl-alert",
+      "description": "可选：发现证书临期、过期或握手异常时推送 JSON 告警的 HTTPS 回调地址"
+    }
+  ]
+}
