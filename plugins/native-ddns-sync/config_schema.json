@@ -1,0 +1,48 @@
+{
+  "title": "动态域名同步配置",
+  "description": "配置公网 IP 探测周期、DNS 服务商及待同步域名记录",
+  "fields": [
+    {
+      "key": "provider",
+      "label": "DNS 服务商",
+      "type": "select",
+      "default": "cloudflare",
+      "required": true,
+      "options": ["cloudflare", "alidns", "webhook"],
+      "description": "选择目标域名解析服务商"
+    },
+    {
+      "key": "domain",
+      "label": "同步域名",
+      "type": "string",
+      "required": true,
+      "placeholder": "home.example.com",
+      "description": "需要自动更新解析记录的完整域名"
+    },
+    {
+      "key": "api_token",
+      "label": "API Token / 密钥",
+      "type": "password",
+      "required": false,
+      "placeholder": "输入服务商 API Token",
+      "description": "仅保存在路由器本地沙盒目录，界面与 AI 回执自动脱敏"
+    },
+    {
+      "key": "interval_sec",
+      "label": "探测间隔（秒）",
+      "type": "number",
+      "default": 300,
+      "required": false,
+      "placeholder": "300",
+      "description": "定时检查公网 IP 变化的周期（建议 60~3600 秒）"
+    },
+    {
+      "key": "enable_ipv6",
+      "label": "启用 IPv6 AAAA 同步",
+      "type": "boolean",
+      "default": false,
+      "required": false,
+      "description": "开启后同时探测公网 IPv6 并更新 AAAA 记录"
+    }
+  ]
+}

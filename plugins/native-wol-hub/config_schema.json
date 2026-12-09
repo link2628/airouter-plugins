@@ -1,0 +1,40 @@
+{
+  "title": "局域网远程唤醒配置",
+  "description": "配置默认 Wake-on-LAN 广播地址、UDP 端口及常用目标主机 MAC 地址",
+  "fields": [
+    {
+      "key": "broadcast_addr",
+      "label": "默认广播地址",
+      "type": "string",
+      "default": "255.255.255.255",
+      "required": true,
+      "placeholder": "192.168.101.255",
+      "description": "发送 Wake-on-LAN Magic Packet 的局域网广播地址"
+    },
+    {
+      "key": "udp_port",
+      "label": "UDP 唤醒端口",
+      "type": "number",
+      "default": 9,
+      "required": false,
+      "placeholder": "9",
+      "description": "标准 Wake-on-LAN UDP 端口，通常为 9 或 7"
+    },
+    {
+      "key": "default_mac",
+      "label": "默认唤醒 MAC 地址",
+      "type": "string",
+      "required": false,
+      "placeholder": "AA:BB:CC:DD:EE:FF",
+      "description": "常用目标主机的网卡 MAC 地址（支持冒号或短横线分隔）"
+    },
+    {
+      "key": "device_note",
+      "label": "默认主机备注",
+      "type": "string",
+      "required": false,
+      "placeholder": "书房台式机 / 家用 NAS",
+      "description": "便于识别目标设备的友好名称"
+    }
+  ]
+}
