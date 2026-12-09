@@ -1,0 +1,15 @@
+{
+  "id": "native-lan-probe",
+  "name": "局域网带宽实测探针",
+  "version": "1.0.1",
+  "description": "纯 Go 原生局域网流式带宽与延迟抖动实测探针：支持下行流式测速、上行零拷贝接收测速、RTT/抖动采样与实时 SVG 波形图。",
+  "arch": "arm64",
+  "entry_bin": "bin/native-lan-probe",
+  "args": [],
+  "listen_loopback_port": 0,
+  "ui_loopback_port": 19102,
+  "ui_path": "/",
+  "memory_limit_mb": 48,
+  "forbids_net_hijack": true,
+  "config_schema": []
+}

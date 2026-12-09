@@ -1,0 +1,15 @@
+{
+  "id": "native-wol-hub",
+  "name": "局域网远程开机助手",
+  "version": "1.0.1",
+  "description": "纯 Go 原生局域网 Wake-on-LAN 远程唤醒控制台：支持构造标准 102 字节 Magic Packet UDP 广播、设备清单持久化与快速唤醒。",
+  "arch": "arm64",
+  "entry_bin": "bin/native-wol-hub",
+  "args": [],
+  "listen_loopback_port": 0,
+  "ui_loopback_port": 19103,
+  "ui_path": "/",
+  "memory_limit_mb": 24,
+  "forbids_net_hijack": true,
+  "config_schema": []
+}

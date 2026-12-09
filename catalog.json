@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-09",
+  "plugins": [
+    {
+      "id": "native-ddns-sync",
+      "name": "原生动态域名同步",
+      "version": "1.0.1",
+      "published_at": "2026-12-09",
+      "updated_at": "2026-12-09",
+      "category": "networking",
+      "category_label": "网络工具",
+      "description": "纯 Go 单二进制沙盒化插件，定期探测公网 IPv4/IPv6 变化并安全同步至主流域名解析记录（支持 Cloudflare API v4、AliDNS 及通用 Webhook）。",
+      "author": "Official",
+      "min_ram_mb": 24,
+      "requires_docker": false,
+      "supported_tiers": ["portable_tr3000", "hub_r1", "flagship_r2"],
+      "quick_note": "100% 自研纯 Go 单文件扩展包，零外部依赖，本地回环隔离运行（仅需 32MB 内存上限）",
+      "non_invasive": true,
+      "archs": {
+        "arm64": {
+          "download_url": "releases/download/v1.0.0/native-ddns-sync-arm64.tar.gz",
+          "sha256": "8888656729d80ea2c4e224e273129b376ab7a5bc4941ab4589532351c367868a",
+          "size_bytes": 3620494,
+          "filename": "native-ddns-sync-arm64.tar.gz"
+        }
+      }
+    },
+    {
+      "id": "native-wol-hub",
+      "name": "局域网设备远程唤醒",
+      "version": "1.0.1",
+      "published_at": "2026-12-09",
+      "updated_at": "2026-12-09",
+      "category": "system",
+      "category_label": "系统运维",
+      "description": "纯 Go 单二进制沙盒化插件，向局域网目标 MAC 主机发送标准 Wake-on-LAN 102 字节 Magic Packet 唤醒封包并支持设备分组管理。",
+      "author": "Official",
+      "min_ram_mb": 24,
+      "requires_docker": false,
+      "supported_tiers": ["portable_tr3000", "hub_r1", "flagship_r2"],
+      "quick_note": "100% 自研纯 Go 单文件扩展包，超低内存占用，全硬件档位开箱可用（仅需 24MB 内存上限）",
+      "non_invasive": true,
+      "archs": {
+        "arm64": {
+          "download_url": "releases/download/v1.0.0/native-wol-hub-arm64.tar.gz",
+          "sha256": "1e75e897dc617522ad19d379eeee67f7d02387e38415da37a5f2ba390bfc97f4",
+          "size_bytes": 3414798,
+          "filename": "native-wol-hub-arm64.tar.gz"
+        }
+      }
+    },
+    {
+      "id": "native-lan-probe",
+      "name": "局域网吞吐与链路探测",
+      "version": "1.0.1",
+      "published_at": "2026-12-09",
+      "updated_at": "2026-12-09",
+      "category": "networking",
+      "category_label": "网络工具",
+      "description": "纯 Go 单二进制沙盒化插件，提供局域网内网带宽测速、抖动评估与端口延迟探测面板。",
+      "author": "Official",
+      "min_ram_mb": 32,
+      "requires_docker": false,
+      "supported_tiers": ["portable_tr3000", "hub_r1", "flagship_r2"],
+      "quick_note": "100% 自研纯 Go 单文件扩展包，通过受控回环 UI 代理访问内网测速面板",
+      "non_invasive": true,
+      "archs": {
+        "arm64": {
+          "download_url": "releases/download/v1.0.0/native-lan-probe-arm64.tar.gz",
+          "sha256": "2b34394c1a384a1b899770ed3eb4443038a6ebdaf7bb73ad7aec2a691a28360e",
+          "size_bytes": 3412485,
+          "filename": "native-lan-probe-arm64.tar.gz"
+        }
+      }
+    },
+    {
+      "id": "native-ssl-watch",
+      "name": "业务域名与证书巡检",
+      "version": "1.0.1",
+      "published_at": "2026-12-09",
+      "updated_at": "2026-12-09",
+      "category": "networking",
+      "category_label": "网络工具",
+      "description": "纯 Go 单二进制沙盒化插件，定期巡检业务域名 HTTPS/TLS 证书剩余到期天数并推送异常提醒。",
+      "author": "Official",
+      "min_ram_mb": 24,
+      "requires_docker": false,
+      "supported_tiers": ["portable_tr3000", "hub_r1", "flagship_r2"],
+      "quick_note": "100% 自研纯 Go 单文件扩展包，本地回环隔离运行，自动跟踪证书有效期",
+      "non_invasive": true,
+      "archs": {
+        "arm64": {
+          "download_url": "releases/download/v1.0.0/native-ssl-watch-arm64.tar.gz",
+          "sha256": "637e1d13fbe4022913caa89bacdf26473adc9ab4ecb2998b68c22ddbfb46cfe9",
+          "size_bytes": 3617698,
+          "filename": "native-ssl-watch-arm64.tar.gz"
+        }
+      }
+    },
+    {
+      "id": "native-backup-sync",
+      "name": "目录定时快照归档助手",
+      "version": "1.0.1",
+      "published_at": "2026-12-09",
+      "updated_at": "2026-12-09",
+      "category": "storage",
+      "category_label": "存储与传输",
+      "description": "纯 Go 单二进制沙盒化插件，对挂载存储的重要目录执行定时压缩归档、历史轮转清理与完整性校验。",
+      "author": "Official",
+      "min_ram_mb": 32,
+      "requires_docker": false,
+      "supported_tiers": ["portable_tr3000", "hub_r1", "flagship_r2"],
+      "quick_note": "100% 自研纯 Go 单文件扩展包，内置 SHA-256 归档校验与容量阈值保护",
+      "non_invasive": true,
+      "archs": {
+        "arm64": {
+          "download_url": "releases/download/v1.0.0/native-backup-sync-arm64.tar.gz",
+          "sha256": "cb5a8fbbb2e3a2748e40c0484d17ffc35befe9aaea3a1676089362af811b5113",
+          "size_bytes": 3552723,
+          "filename": "native-backup-sync-arm64.tar.gz"
+        }
+      }
+    }
+  ]
+}

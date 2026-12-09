@@ -1,0 +1,15 @@
+{
+  "id": "native-backup-sync",
+  "name": "目录定时快照归档助手",
+  "version": "1.0.1",
+  "description": "纯 Go 标准库实现的安全目录定时 .tar.gz 快照归档、份数轮转清理与 SHA-256 完整性校验插件，适用于外接存储与数据目录定期备份。",
+  "arch": "arm64",
+  "entry_bin": "bin/native-backup-sync",
+  "args": [],
+  "listen_loopback_port": 0,
+  "ui_loopback_port": 19113,
+  "ui_path": "/",
+  "memory_limit_mb": 32,
+  "forbids_net_hijack": true,
+  "config_schema": []
+}

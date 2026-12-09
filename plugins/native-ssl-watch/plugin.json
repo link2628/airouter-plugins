@@ -1,0 +1,15 @@
+{
+  "id": "native-ssl-watch",
+  "name": "业务域名与证书巡检",
+  "version": "1.0.1",
+  "description": "纯 Go 原生 HTTPS/TLS 域名证书到期与握手状态巡检工具：支持多域名监控、叶子证书解析、剩余天数预警与 Webhook 告警通知。",
+  "arch": "arm64",
+  "entry_bin": "bin/native-ssl-watch",
+  "args": [],
+  "listen_loopback_port": 0,
+  "ui_loopback_port": 19106,
+  "ui_path": "/",
+  "memory_limit_mb": 24,
+  "forbids_net_hijack": true,
+  "config_schema": []
+}
