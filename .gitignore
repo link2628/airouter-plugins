@@ -6,3 +6,7 @@ dist-*/
 *.exe
 .DS_Store
 Thumbs.db
+
+# Theme packs are served from the repo path <base>/themes/ (the theme track needs
+# manifest.json, manifest.json.sig and the archives side by side), so keep them.
+!themes/*.tar.gz
