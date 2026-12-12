@@ -1,0 +1,53 @@
+{
+    "generated_at":  "2026-12-12T04:16:33Z",
+    "items":  [
+                  {
+                      "id":  "obsidian-cyan",
+                      "name":  "曜石青极客暗色",
+                      "mode":  "dark",
+                      "version":  "1.1.0",
+                      "min_core_version":  "0.9.3",
+                      "updated_at":  "2026-12-12",
+                      "description":  "高对比深空曜石底色配冷青高亮，适合夜间长时间运维与大屏监控",
+                      "filename":  "obsidian-cyan-theme.tar.gz",
+                      "size_bytes":  1804,
+                      "sha256":  "6138f8692f3aafcc1224d7a4bb33c82ed56ef0edce71839550b8978a8c4c2bf7"
+                  },
+                  {
+                      "id":  "nordic-frost",
+                      "name":  "北欧冰川浅色",
+                      "mode":  "light",
+                      "version":  "1.1.0",
+                      "min_core_version":  "0.9.3",
+                      "updated_at":  "2026-12-12",
+                      "description":  "清透冰川蓝灰底色与钢蓝主调，层次分明，适合日间高密度表格审阅",
+                      "filename":  "nordic-frost-theme.tar.gz",
+                      "size_bytes":  1854,
+                      "sha256":  "eb477e98b32fb092dfe36e78f069e2eda5868fd89be2d7a2f129ad60d9a288e2"
+                  },
+                  {
+                      "id":  "emerald-ops",
+                      "name":  "翡翠护航深色",
+                      "mode":  "dark",
+                      "version":  "1.1.0",
+                      "min_core_version":  "0.9.3",
+                      "updated_at":  "2026-12-12",
+                      "description":  "沉稳墨绿暗底搭配翡翠绿态势高亮，契合网络安全值守与链路巡检场景",
+                      "filename":  "emerald-ops-theme.tar.gz",
+                      "size_bytes":  1812,
+                      "sha256":  "7208c60d99a1089b9fdb19020e031b12ed073dcdadb09cbe926cb258cc7e88e0"
+                  },
+                  {
+                      "id":  "warm-paper",
+                      "name":  "暖砂护眼办公",
+                      "mode":  "light",
+                      "version":  "1.1.0",
+                      "min_core_version":  "0.9.3",
+                      "updated_at":  "2026-12-12",
+                      "description":  "柔和暖砂纸感底色降低蓝光刺激，搭配琥珀棕强调色，适合全天候舒适办公",
+                      "filename":  "warm-paper-theme.tar.gz",
+                      "size_bytes":  1753,
+                      "sha256":  "6babf6ac51b5ad71d2870e1c9638562a8fc36010a0a747ea0136db783582734b"
+                  }
+              ]
+}

@@ -21,3 +21,16 @@ This repository hosts **100% pure-white, neutral, self-developed Go utility plug
 | `native-lan-probe` | 局域网吞吐与链路探测 | `1.0.1` | `arm64` | `native-lan-probe-arm64.tar.gz` |
 | `native-ssl-watch` | 业务域名与证书巡检 | `1.0.1` | `arm64` | `native-ssl-watch-arm64.tar.gz` |
 | `native-backup-sync` | 目录定时快照归档助手 | `1.0.1` | `arm64` | `native-backup-sync-arm64.tar.gz` |
+
+## Theme Packs (`themes/`)
+
+The console theme track reads `<mirror_base_url>/themes/manifest.json`, `<mirror_base_url>/themes/manifest.json.sig` (Ed25519, mandatory) and `<mirror_base_url>/themes/<id>-theme.tar.gz`, so theme archives live in the repository itself rather than in Releases. Use `https://raw.githubusercontent.com/link2628/airouter-plugins/main` as the theme mirror base.
+
+| ID | Name | Version | Mode | Archive |
+| :--- | :--- | :--- | :--- | :--- |
+| `obsidian-cyan` | 曜石青极客暗色 | `1.1.0` | dark | `obsidian-cyan-theme.tar.gz` |
+| `nordic-frost` | 北欧冰川浅色 | `1.1.0` | light | `nordic-frost-theme.tar.gz` |
+| `emerald-ops` | 翡翠护航深色 | `1.1.0` | dark | `emerald-ops-theme.tar.gz` |
+| `warm-paper` | 暖砂护眼办公 | `1.1.0` | light | `warm-paper-theme.tar.gz` |
+
+Each `theme.json` carries pure colours only (`#rrggbb` / `rgba(r, g, b, a)`), including every `--ui-*` semantic token; see `docs/THEME_PACK_CONTRACT.md` in the core repository.
